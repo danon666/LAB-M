@@ -1,4 +1,33 @@
 {
-  "todos": [],
+  "todos": [
+    {
+      "title": "sadasd",
+      "deadline": "2026-12-14T23:00:00.000Z",
+      "completed": true,
+      "archived": true,
+      "id": "3nL46HmdnMU"
+    },
+    {
+      "title": "task 1",
+      "deadline": "2026-12-13T23:00:00.000Z",
+      "completed": true,
+      "archived": true,
+      "id": "yca_oEYw2rg"
+    },
+    {
+      "title": "task 2",
+      "deadline": "2026-12-22T23:00:00.000Z",
+      "completed": true,
+      "archived": true,
+      "id": "esn4K49m9KI"
+    },
+    {
+      "title": "task 3",
+      "deadline": "2026-12-30T23:00:00.000Z",
+      "completed": true,
+      "archived": true,
+      "id": "iPPFnkrgUJ0"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }

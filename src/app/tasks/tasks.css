@@ -6,130 +6,147 @@
 
 .new-task {
   display: flex;
-  align-items: flex-end;
+  align-items: flex-start;
   gap: 0.75rem;
   margin-bottom: 1.5rem;
   padding: 1rem;
-  background: #ffffff;
+  background: var(--mat-sys-surface-container-low);
   border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--mat-sys-level1);
+}
+
+.new-task mat-form-field {
+  flex: 1;
+}
+
+.new-task button {
+  margin-top: 8px;
 }
 
 .new-task input[type="text"] {
   flex: 1;
 }
 
-.new-task input,
-.new-task button {
-  padding: 0.5rem 0.75rem;
-  border: 1px solid #c9d1e6;
-  border-radius: 6px;
-  font: inherit;
-}
 
-.new-task button {
-  background: #3a56d4;
-  border-color: #3a56d4;
-  color: #ffffff;
-  cursor: pointer;
-}
+/*.new-task button {*/
+/*  background: #3a56d4;*/
+/*  border-color: #3a56d4;*/
+/*  color: #ffffff;*/
+/*  cursor: pointer;*/
+/*}*/
 
-.new-task button:hover {
-  background: #2f46b0;
-}
+/*.new-task button:hover {*/
+/*  background: #2f46b0;*/
+/*}*/
 
-.tasks {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
+/*.tasks {*/
+/*  display: flex;*/
+/*  flex-direction: column;*/
+/*  gap: 0.5rem;*/
+/*}*/
 
-.task {
-  display: grid;
-  grid-template-columns: 1fr auto auto;
-  align-items: center;
-  gap: 1rem;
-  padding: 0.75rem 1rem;
-  background: #ffffff;
-  border-left: 4px solid #3a56d4;
-  border-radius: 6px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
-}
+/*.task {*/
+/*  display: grid;*/
+/*  grid-template-columns: 1fr auto auto;*/
+/*  align-items: center;*/
+/*  gap: 1rem;*/
+/*  padding: 0.75rem 1rem;*/
+/*  background: #ffffff;*/
+/*  border-left: 4px solid #3a56d4;*/
+/*  border-radius: 6px;*/
+/*  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);*/
+/*}*/
 
-.task:hover {
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
-}
+/*.task:hover {*/
+/*  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);*/
+/*}*/
 
-.title {
-  font-weight: 600;
-  color: #1f2a44;
-}
+/*.title {*/
+/*  font-weight: 600;*/
+/*  color: #1f2a44;*/
+/*}*/
 
-.deadline {
-  font-size: 0.9rem;
-  color: #6b7694;
-}
+/*.deadline {*/
+/*  font-size: 0.9rem;*/
+/*  color: #6b7694;*/
+/*}*/
 
-.actions {
-  display: flex;
-  align-items: center;
-}
+/*.actions {*/
+/*  display: flex;*/
+/*  align-items: center;*/
+/*}*/
 
-.actions input[type="checkbox"] {
-  width: 1.2rem;
-  height: 1.2rem;
-  cursor: pointer;
-}
+/*.actions input[type="checkbox"] {*/
+/*  width: 1.2rem;*/
+/*  height: 1.2rem;*/
+/*  cursor: pointer;*/
+/*}*/
 .new-task:empty {
   display: none;
 }
 
-.form-group {
+/*.form-group {*/
+/*  display: flex;*/
+/*  flex-direction: column;*/
+/*  gap: 0.25rem;*/
+/*}*/
+
+/*.form-group:first-child {*/
+/*  flex: 1;*/
+/*}*/
+
+/*.form-group label {*/
+/*  font-size: 0.85rem;*/
+/*  font-weight: 600;*/
+/*  color: #1f2a44;*/
+/*}*/
+
+/*.task.completed {*/
+/*  border-left-color: #2e9e5b;*/
+/*  background: #f3f8f5;*/
+/*}*/
+
+/*.task.completed .title {*/
+/*  text-decoration: line-through;*/
+/*  color: #8a94ad;*/
+/*}*/
+
+/*.task.completed .deadline {*/
+/*  opacity: 0.6;*/
+/*}*/
+
+/*.btn-archive {*/
+/*  margin-top: 1rem;*/
+/*  padding: 0.6rem 1rem;*/
+/*  border: none;*/
+/*  border-radius: 6px;*/
+/*  background: #3a56d4;*/
+/*  color: #ffffff;*/
+/*  font: inherit;*/
+/*  cursor: pointer;*/
+/*}*/
+
+/*.btn-archive:hover:not(:disabled) {*/
+/*  background: #2f46b0;*/
+/*}*/
+
+/*.btn-archive:disabled {*/
+/*  opacity: 0.6;*/
+/*  cursor: not-allowed;*/
+/*}*/
+
+.tasks {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
 }
 
-.form-group:first-child {
-  flex: 1;
+mat-card.completed {
+  opacity: 0.5;
 }
 
-.form-group label {
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: #1f2a44;
-}
-
-.task.completed {
-  border-left-color: #2e9e5b;
-  background: #f3f8f5;
-}
-
-.task.completed .title {
+mat-card.completed mat-card-title,
+mat-card.completed mat-card-subtitle {
   text-decoration: line-through;
-  color: #8a94ad;
-}
-
-.task.completed .deadline {
-  opacity: 0.6;
-}
-
-.btn-archive {
-  margin-top: 1rem;
-  padding: 0.6rem 1rem;
-  border: none;
-  border-radius: 6px;
-  background: #3a56d4;
-  color: #ffffff;
-  font: inherit;
-  cursor: pointer;
-}
-
-.btn-archive:hover:not(:disabled) {
-  background: #2f46b0;
-}
-
-.btn-archive:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
 }

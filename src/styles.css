@@ -1,163 +1,165 @@
+/*:root {*/
+/*  --color-bg: #f4f6fb;*/
+/*  --color-surface: #ffffff;*/
+/*  --color-text: #1f2937;*/
+/*  --color-muted: #6b7280;*/
+/*  --color-primary: #3b5bdb;*/
+/*  --color-primary-dark: #2f49b0;*/
+/*  --color-danger: #e03131;*/
+/*  --color-danger-dark: #b32626;*/
+/*  --color-border: #dfe3ec;*/
+/*  --radius: 8px;*/
+/*  --shadow: 0 2px 8px rgba(31, 41, 55, 0.08);*/
+/*  --font-main: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;*/
+/*}*/
 
-:root {
-  --color-bg: #f4f6fb;
-  --color-surface: #ffffff;
-  --color-text: #1f2937;
-  --color-muted: #6b7280;
-  --color-primary: #3b5bdb;
-  --color-primary-dark: #2f49b0;
-  --color-danger: #e03131;
-  --color-danger-dark: #b32626;
-  --color-border: #dfe3ec;
-  --radius: 8px;
-  --shadow: 0 2px 8px rgba(31, 41, 55, 0.08);
-  --font-main: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-}
+/**,*/
+/**::before,*/
+/**::after {*/
+/*  box-sizing: border-box;*/
+/*}*/
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
+/*html,*/
+/*body {*/
+/*  margin: 0;*/
+/*  padding: 0;*/
+/*  min-height: 100%;*/
+/*}*/
 
-html,
-body {
-  margin: 0;
-  padding: 0;
-  min-height: 100%;
-}
+/*body {*/
+/*  font-family: var(--font-main);*/
+/*  font-size: 16px;*/
+/*  line-height: 1.5;*/
+/*  color: var(--color-text);*/
+/*  background-color: var(--color-bg);*/
+/*}*/
 
-body {
-  font-family: var(--font-main);
-  font-size: 16px;
-  line-height: 1.5;
-  color: var(--color-text);
-  background-color: var(--color-bg);
-}
+/*h1,*/
+/*h2,*/
+/*h3 {*/
+/*  margin: 0 0 0.75rem;*/
+/*  line-height: 1.25;*/
+/*}*/
 
-h1,
-h2,
-h3 {
-  margin: 0 0 0.75rem;
-  line-height: 1.25;
-}
+/*a {*/
+/*  color: var(--color-primary);*/
+/*  text-decoration: none;*/
+/*}*/
 
-a {
-  color: var(--color-primary);
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
-}
-
-
-label {
-  display: block;
-  margin-bottom: 0.25rem;
-  font-weight: 600;
-  font-size: 0.9rem;
-}
-
-input,
-select,
-textarea {
-  width: 100%;
-  padding: 0.55rem 0.75rem;
-  font: inherit;
-  color: inherit;
-  background-color: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  transition: border-color 0.15s, box-shadow 0.15s;
-}
-
-input:focus,
-select:focus,
-textarea:focus {
-  outline: none;
-  border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(59, 91, 219, 0.2);
-}
-
-input.ng-invalid.ng-touched,
-textarea.ng-invalid.ng-touched {
-  border-color: var(--color-danger);
-}
+/*a:hover {*/
+/*  text-decoration: underline;*/
+/*}*/
 
 
-button,
-.btn {
-  display: inline-block;
-  padding: 0.55rem 1.1rem;
-  font: inherit;
-  font-weight: 600;
-  color: #fff;
-  background-color: var(--color-primary);
-  border: none;
-  border-radius: var(--radius);
-  cursor: pointer;
-  transition: background-color 0.15s, transform 0.05s;
-}
+/*label {*/
+/*  display: block;*/
+/*  margin-bottom: 0.25rem;*/
+/*  font-weight: 600;*/
+/*  font-size: 0.9rem;*/
+/*}*/
 
-button:hover,
-.btn:hover {
-  background-color: var(--color-primary-dark);
-  text-decoration: none;
-}
+/*input,*/
+/*select,*/
+/*textarea {*/
+/*  width: 100%;*/
+/*  padding: 0.55rem 0.75rem;*/
+/*  font: inherit;*/
+/*  color: inherit;*/
+/*  background-color: var(--color-surface);*/
+/*  border: 1px solid var(--color-border);*/
+/*  border-radius: var(--radius);*/
+/*  transition: border-color 0.15s, box-shadow 0.15s;*/
+/*}*/
 
-button:active,
-.btn:active {
-  transform: translateY(1px);
-}
+/*input:focus,*/
+/*select:focus,*/
+/*textarea:focus {*/
+/*  outline: none;*/
+/*  border-color: var(--color-primary);*/
+/*  box-shadow: 0 0 0 3px rgba(59, 91, 219, 0.2);*/
+/*}*/
 
-button:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-}
-
-button.danger,
-.btn.danger {
-  background-color: var(--color-danger);
-}
-
-button.danger:hover,
-.btn.danger:hover {
-  background-color: var(--color-danger-dark);
-}
+/*input.ng-invalid.ng-touched,*/
+/*textarea.ng-invalid.ng-touched {*/
+/*  border-color: var(--color-danger);*/
+/*}*/
 
 
-table {
-  width: 100%;
-  border-collapse: collapse;
-  background-color: var(--color-surface);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
-  overflow: hidden;
-}
+/*button,*/
+/*.btn {*/
+/*  display: inline-block;*/
+/*  padding: 0.55rem 1.1rem;*/
+/*  font: inherit;*/
+/*  font-weight: 600;*/
+/*  color: #fff;*/
+/*  background-color: var(--color-primary);*/
+/*  border: none;*/
+/*  border-radius: var(--radius);*/
+/*  cursor: pointer;*/
+/*  transition: background-color 0.15s, transform 0.05s;*/
+/*}*/
 
-th,
-td {
-  padding: 0.75rem 1rem;
-  text-align: left;
-  border-bottom: 1px solid var(--color-border);
-}
+/*button:hover,*/
+/*.btn:hover {*/
+/*  background-color: var(--color-primary-dark);*/
+/*  text-decoration: none;*/
+/*}*/
 
-th {
-  background-color: #eef1fa;
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
+/*button:active,*/
+/*.btn:active {*/
+/*  transform: translateY(1px);*/
+/*}*/
 
-tr:last-child td {
-  border-bottom: none;
-}
+/*button:disabled {*/
+/*  opacity: 0.5;*/
+/*  cursor: not-allowed;*/
+/*}*/
 
-tbody tr:hover {
-  background-color: #f8f9fe;
-}
+/*button.danger,*/
+/*.btn.danger {*/
+/*  background-color: var(--color-danger);*/
+/*}*/
 
-ul {
-  padding-left: 1.25rem;
-}
+/*button.danger:hover,*/
+/*.btn.danger:hover {*/
+/*  background-color: var(--color-danger-dark);*/
+/*}*/
+
+
+/*table {*/
+/*  width: 100%;*/
+/*  border-collapse: collapse;*/
+/*  background-color: var(--color-surface);*/
+/*  border-radius: var(--radius);*/
+/*  box-shadow: var(--shadow);*/
+/*  overflow: hidden;*/
+/*}*/
+
+/*th,*/
+/*td {*/
+/*  padding: 0.75rem 1rem;*/
+/*  text-align: left;*/
+/*  border-bottom: 1px solid var(--color-border);*/
+/*}*/
+
+/*th {*/
+/*  background-color: #eef1fa;*/
+/*  font-size: 0.85rem;*/
+/*  text-transform: uppercase;*/
+/*  letter-spacing: 0.04em;*/
+/*}*/
+
+/*tr:last-child td {*/
+/*  border-bottom: none;*/
+/*}*/
+
+/*tbody tr:hover {*/
+/*  background-color: #f8f9fe;*/
+/*}*/
+
+/*ul {*/
+/*  padding-left: 1.25rem;*/
+/*}*/
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
